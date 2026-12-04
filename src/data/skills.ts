@@ -1,0 +1,1 @@
+export const skills = [{name:'Premiere Pro',kind:'EDITING'},{name:'After Effects',kind:'MOTION'},{name:'Photoshop',kind:'IMAGE'},{name:'Color grading',kind:'FINISH'},{name:'Sound design',kind:'ATMOSPHERE'},{name:'Motion graphics',kind:'MOVEMENT'},{name:'Visual storytelling',kind:'FOUNDATION'}];

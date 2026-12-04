@@ -1,0 +1,1 @@
+export const config = { name: 'Avnish Sharma', email: 'hello@yourdomain.com', whatsapp: 'https://wa.me/00000000000', instagram: 'https://instagram.com/yourhandle', linkedin: 'https://linkedin.com/in/yourprofile' };
